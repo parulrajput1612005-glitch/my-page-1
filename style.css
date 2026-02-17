@@ -1,0 +1,17 @@
+    .brand {
+        background-color: lightgray;
+        padding: 10px;
+        border-radius: 5px;
+        width: 200px;
+        margin: 20px auto;
+        background-color: aqua;
+
+    
+    }
+    .brand p {
+        margin: 5px 0;
+       border-radius: 10px;
+         background-color: white;
+        padding: 5px;
+        
+    }
